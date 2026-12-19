@@ -1,0 +1,11 @@
+ckd.db
+*.db
+patients_list.csv
+ckd_all_patients.csv
+patient_*_history.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
